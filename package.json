@@ -1,0 +1,95 @@
+{
+  "name": "blood-language-community",
+  "displayName": "Blood Language (Unofficial)",
+  "description": "Unofficial Blood programming language highlighting, trusted-workspace LSP and project commands",
+  "version": "0.2.0",
+  "publisher": "codesbyfebin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blood-programming-language/blood-vscode"
+  },
+  "engines": {
+    "vscode": "^1.91.0"
+  },
+  "main": "./extension.js",
+  "categories": [
+    "Programming Languages"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false
+    }
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "blood",
+        "extensions": [
+          ".blood"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "blood",
+        "scopeName": "source.blood",
+        "path": "./blood.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "blood.check",
+        "title": "Blood: Check"
+      },
+      {
+        "command": "blood.test",
+        "title": "Blood: Test"
+      },
+      {
+        "command": "blood.run",
+        "title": "Blood: Run"
+      },
+      {
+        "command": "blood.lint",
+        "title": "Blood: Lint"
+      },
+      {
+        "command": "blood.build",
+        "title": "Blood: Build"
+      }
+    ],
+    "configuration": {
+      "properties": {
+        "blood.path": {
+          "type": "string",
+          "default": "blood",
+          "scope": "machine",
+          "description": "Path to the blood binary"
+        },
+        "blood.lsp.enabled": {
+          "type": "boolean",
+          "default": true,
+          "scope": "machine",
+          "description": "Start the Blood language server in trusted workspaces."
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "vscode-languageclient": "9.0.1"
+  },
+  "icon": "assets/icon.png",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "activationEvents": [
+    "onLanguage:blood",
+    "onCommand:blood.check",
+    "onCommand:blood.test",
+    "onCommand:blood.run",
+    "onCommand:blood.lint",
+    "onCommand:blood.build"
+  ]
+}

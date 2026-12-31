@@ -1,0 +1,9 @@
+.github/**
+test/**
+skills/**
+AGENTS.md
+SKILL.md
+llms*.txt
+SECURITY.md
+CONTRIBUTING.md
+package-lock.json
