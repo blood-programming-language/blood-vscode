@@ -1,0 +1,19 @@
+namespace blood_editor_fixture
+
+/// Compiler-backed syntax fixture with a derived struct and line validation.
+@derive(std.Json)
+pub struct EditorFixture {
+    pub title: str
+    pub line: u64
+}
+pub fn line_is_valid(line: u64) -> bool {
+    line > 0
+}
+
+pub fn main() -> u8 {
+    if line_is_valid(1) && !line_is_valid(0) { 0 } else { 1 }
+}
+
+test "example contract" {
+    assert line_is_valid(1) && !line_is_valid(0)
+}

@@ -1,0 +1,7 @@
+Package {
+    name: "blood_editor_fixture"
+    version: "0.2.1"
+    entry: "blood_editor_fixture.main"
+    toolchain: "0.0.28"
+    caps: []
+}
