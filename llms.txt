@@ -1,10 +1,11 @@
 # blood-vscode
 
-> Unofficial VS Code extension for Blood highlighting and LSP. Independent community local candidate, not released.
+> Unofficial VS Code extension for Blood highlighting and LSP. Independent experimental community project.
 
 ## Reference
 - [README](README.md)
 - [Implementation](extension-core.js)
+- [Manifest](package.blood)
 - [Agent skill](skills/blood-vscode/SKILL.md)
 - [Security](SECURITY.md)
 
